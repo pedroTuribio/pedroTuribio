@@ -15,7 +15,6 @@ Sou graduando em **Engenharia de Software**  e atuo há **4 anos como Instrutor 
 
 - 🎓 **Engenharia de Software** (Em andamento)
 
----
 
 ## 🚀 Tech Stack
 
@@ -41,7 +40,6 @@ Sou graduando em **Engenharia de Software**  e atuo há **4 anos como Instrutor 
   </a>
 </div>
 
----
 
 <p align="center">
   <em>💬 “Aprender é o único deploy que nunca falha.”</em><br>
