@@ -11,12 +11,9 @@
 
 ## 🧠 Sobre Mim
 
-Sou graduando em **Engenharia de Software** (5º período) e atuo há **4 anos como Instrutor de Informática**. Minha trajetória é marcada pela versatilidade: transito entre o desenvolvimento de software, análise de dados e a infraestrutura de redes.
+Sou graduando em **Engenharia de Software**  e atuo há **4 anos como Instrutor de Informática**. Minha trajetória é marcada pela versatilidade: transito entre o desenvolvimento de software, análise de dados e a infraestrutura de redes.
 
 - 🎓 **Engenharia de Software** (Em andamento)
-- 👨‍🏫 **4 anos de experiência** com ensino técnico e suporte.
-- 🤖 Especialização em **Redes Neurais Artificiais** e **IA** aplicada ao desenvolvimento.
-- 📍 Palmas - TO
 
 ---
 
@@ -27,29 +24,8 @@ Sou graduando em **Engenharia de Software** (5º período) e atuo há **4 anos c
   <img src="https://skillicons.dev/icons?i=python,js,html,css,react,bootstrap&perline=10" />
 </div>
 
-### 📊 Dados & Inteligência Artificial
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,py&perline=10" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=microsoftpowerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Neural_Networks-000000?style=for-the-badge&logo=data:image/png;base64,..." alt="AI" />
-</div>
-
-### ⚙️ Infraestrutura & Ferramentas
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=github,vscode,figma,windows,linux&perline=10" />
-  <img src="https://img.shields.io/badge/Redes-Cisco-blue?style=for-the-badge&logo=cisco" alt="Redes" />
-</div>
-
 ---
 
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=pedroTuribio&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedroTuribio&layout=compact&langs_count=7&theme=dracula"/>
-</div>
-
----
 
 ## 🌐 Conecte-se Comigo
 
