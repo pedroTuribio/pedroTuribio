@@ -1,16 +1,40 @@
 <div align="center">
 
-# Olá, eu sou o Pedro Carvalho 👋
+<img src="assets/orbital.svg" width="130" alt="Órbita animada" />
 
-[![Engenharia de Software](https://img.shields.io/badge/Engenharia%20de%20Software-em%20formação-1f883d?style=for-the-badge)](https://github.com/pedroTuribio)
-[![Instrutor de TI](https://img.shields.io/badge/Instrutor%20de%20TI-4%20anos-blueviolet?style=for-the-badge)](https://github.com/pedroTuribio)
-[![Palmas/TO](https://img.shields.io/badge/Palmas-TO-orange?style=for-the-badge)](https://github.com/pedroTuribio)
+# Pedro Carvalho 👋
 
-🚀 **Engenheiro de Software em formação** · 👨‍🏫 **Instrutor de TI** · 🧠 **Entusiasta de IA**
+### Engenheiro de Software em formação · Instrutor de TI · Entusiasta de IA
 
-[Portfólio](https://pedroturibio.github.io/skills-github-pages/) · [LinkedIn](https://www.linkedin.com/in/pedro-carvalho-turibio-78158337a/) · [E-mail](mailto:pedrocarvalhoturibio5@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-pedroTuribio-181717?style=for-the-badge&logo=github)](https://github.com/pedroTuribio)
+[![Formação](https://img.shields.io/badge/Eng._Software-em%20formação-1f883d?style=for-the-badge)](https://github.com/pedroTuribio)
+[![Experiência](https://img.shields.io/badge/Instrutor-4%20anos-blueviolet?style=for-the-badge)](https://github.com/pedroTuribio)
+[![Localização](https://img.shields.io/badge/Palmas-TO-orange?style=for-the-badge)](https://github.com/pedroTuribio)
+
+🚀 **Construindo soluções com código, ensinando com propósito.**
+
+[💼 Portfólio](https://pedroturibio.github.io/skills-github-pages/) · [🔗 LinkedIn](https://www.linkedin.com/in/pedro-carvalho-turibio-78158337a/) · [📧 E-mail](mailto:pedrocarvalhoturibio5@gmail.com)
 
 </div>
+
+---
+
+## 📈 Meu GitHub em tempo real
+
+<div align="center">
+
+[![Seguidores](https://img.shields.io/github/followers/pedroTuribio?style=for-the-badge&logo=github&color=1f883d)](https://github.com/pedroTuribio?tab=followers)
+[![Repositórios](https://img.shields.io/github/repos/pedroTuribio?style=for-the-badge&logo=github&color=blueviolet)](https://github.com/pedroTuribio?tab=repositories)
+[![Contribuições no ano](https://img.shields.io/github/contributions/pedroTuribio?style=for-the-badge&logo=github&color=orange)](https://github.com/pedroTuribio)
+[![Streak](https://github-readme-streak-stats.herokuapp.com/?user=pedroTuribio&theme=radical&hide_border=true)](https://github.com/pedroTuribio)
+
+**🐍 Minha atividade de contribuições (atualizada todo dia por GitHub Actions):**
+
+![Snake dark](https://raw.githubusercontent.com/pedroTuribio/pedroTuribio/main/dist/github-snake-dark.svg)
+
+</div>
+
+> _Os dados acima são gerados automaticamente a partir da minha atividade real no GitHub — sem atualização manual._
 
 ---
 
@@ -29,21 +53,13 @@ Busco minha **primeira oportunidade profissional** em desenvolvimento de softwar
 
 ## 🚀 Tech Stack
 
-### 💻 Desenvolvimento & Linguagens
+<div align="center">
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=dart,flutter,python,js,html,css,react,bootstrap&perline=10" alt="Tech Stack" />
+| Desenvolvimento | Ferramentas | Fundamentos |
+| :---: | :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=dart,flutter,python,js,html,css,react,bootstrap&perline=5" alt="Linguagens" /> | <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&perline=4" alt="Ferramentas" /> | Estrutura de dados<br>Algoritmos · POO<br>Design Systems |
+
 </div>
-
-### 🛠️ Ferramentas
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&perline=10" alt="Ferramentas" />
-</div>
-
-### 🧩 Fundamentos
-
-Estrutura de dados · Algoritmos · POO · Design Systems
 
 ---
 
@@ -59,18 +75,6 @@ Estrutura de dados · Algoritmos · POO · Design Systems
 | [Monitoramento EscolaR](https://github.com/pedroTuribio/monitoramento-escolaR) | Sistema de monitoramento | C++ |
 
 > Veja todos os repositórios em [github.com/pedroTuribio?tab=repositories](https://github.com/pedroTuribio?tab=repositories)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Pedro's GitHub stats](https://github-readme-stats.vercel.app/api?username=pedroTuribio&show_icons=true&theme=radical&hide_border=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pedroTuribio&layout=compact&theme=radical&hide_border=true)
-
-</div>
 
 ---
 
