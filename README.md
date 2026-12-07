@@ -40,7 +40,7 @@
 
 ## 🧠 Sobre mim
 
-Sou graduando em **Engenharia de Software** e atuo há **4 anos como Instrutor de Informática**. Minha trajetória é marcada pela versatilidade: transito entre o desenvolvimento de software, análise de dados e infraestrutura de redes.
+estou me graduando em **Engenharia de Software** e. Minha trajetória é marcada pela versatilidade: transito entre o desenvolvimento de software, análise de dados e infraestrutura de redes.
 
 Busco minha **primeira oportunidade profissional** em desenvolvimento de software, onde posso unir ensino, código e resolução de problemas.
 
