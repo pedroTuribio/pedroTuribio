@@ -13,7 +13,7 @@
 
 🚀 **Construindo soluções com código, ensinando com propósito.**
 
-[💼 Portfólio](https://pedroturibio.github.io/skills-github-pages/) · [🔗 LinkedIn](https://www.linkedin.com/in/pedro-carvalho-turibio-78158337a/) · [📧 E-mail](mailto:pedrocarvalhoturibio5@gmail.com)
+[💼 Portfólio](https://pedroturibio.github.io/) · [🔗 LinkedIn](https://www.linkedin.com/in/pedro-carvalho-turibio-78158337a/) · [📧 E-mail](mailto:pedrocarvalhoturibio5@gmail.com)
 
 </div>
 
@@ -82,7 +82,7 @@ Busco minha **primeira oportunidade profissional** em desenvolvimento de softwar
 
 <div align="center">
 
-<a href="https://pedroturibio.github.io/skills-github-pages/"><img src="https://skillicons.dev/icons?i=github" alt="Portfólio" width="40" /></a>
+<a href="https://pedroturibio.github.io/"><img src="https://skillicons.dev/icons?i=github" alt="Portfólio" width="40" /></a>
 <a href="https://www.linkedin.com/in/pedro-carvalho-turibio-78158337a/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40" /></a>
 <a href="https://www.instagram.com/_pedrocarvalhot/"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" width="40" /></a>
 <a href="mailto:pedrocarvalhoturibio5@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="40" /></a>
