@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="assets/orbital.svg" width="130" alt="Órbita animada" />
+<img src="assets/hero.svg" width="100%" alt="Banner animado de Pedro Carvalho — céu estrelado, aurora, órbitas e áreas de atuação digitadas" />
 
-# Pedro Carvalho 👋
-
-### Engenheiro de Software em formação · Instrutor de TI · Entusiasta de IA
+### 👋 Engenheiro de Software em formação · Instrutor de TI · Entusiasta de IA
 
 [![GitHub](https://img.shields.io/badge/GitHub-pedroTuribio-181717?style=for-the-badge&logo=github)](https://github.com/pedroTuribio)
 [![Formação](https://img.shields.io/badge/Eng._Software-em%20formação-1f883d?style=for-the-badge)](https://github.com/pedroTuribio)

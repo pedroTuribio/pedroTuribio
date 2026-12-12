@@ -62,9 +62,3 @@
   <circle class="planet" cx="570" cy="350" r="8"/>
   <circle class="planet" cx="640" cy="350" r="8"/>
 </svg>
-
-  <!-- Planetas -->
-  <circle class="planet" cx="420" cy="300" r="10"/>
-  <circle class="planet" cx="480" cy="300" r="10"/>
-  <circle class="planet" cx="540" cy="300" r="10"/>
-</svg>
