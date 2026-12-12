@@ -43,7 +43,6 @@ estou me graduando em **Engenharia de Software** e. Minha trajetória é marcada
 Busco minha **primeira oportunidade profissional** em desenvolvimento de software, onde posso unir ensino, código e resolução de problemas.
 
 - 🎓 Engenharia de Software — em andamento
-- 👨‍🏫 Instrutor de Informática — 4 anos
 - 📍 Palmas, Tocantins — Brasil
 - 💻 Dart/Flutter, Python, C++, JavaScript
 
