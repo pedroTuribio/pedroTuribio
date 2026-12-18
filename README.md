@@ -6,7 +6,6 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-pedroTuribio-181717?style=for-the-badge&logo=github)](https://github.com/pedroTuribio)
 [![Formação](https://img.shields.io/badge/Eng._Software-em%20formação-1f883d?style=for-the-badge)](https://github.com/pedroTuribio)
-[![Experiência](https://img.shields.io/badge/Instrutor-4%20anos-blueviolet?style=for-the-badge)](https://github.com/pedroTuribio)
 [![Localização](https://img.shields.io/badge/Palmas-TO-orange?style=for-the-badge)](https://github.com/pedroTuribio)
 
 🚀 **Construindo soluções com código, ensinando com propósito.**
