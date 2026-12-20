@@ -23,7 +23,7 @@
 Graduando em **Engenharia de Software**, com interesse em desenvolvimento de software, dados e inteligência artificial. Gosto de transformar problemas reais em soluções práticas e acessíveis.
 
 - 🎓 Engenharia de Software — em andamento
-- 🏆 **6º lugar no HackRun** (6º de 48 participantes)
+- 🏆 **5º lugar no HackRun** (5º de 48 participantes)
 - 📍 Palmas, Tocantins — Brasil
 - 💻 Foco em Dart/Flutter, Python, JavaScript e C++
 - 🎯 Em busca da minha primeira oportunidade na área de tecnologia
